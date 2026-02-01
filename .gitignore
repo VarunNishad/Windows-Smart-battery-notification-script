@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and runtime files
+*.log
+.battery_lock
+.snooze
+debug_bat.txt
+startup_error.txt
+vbs_log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
